@@ -1,0 +1,21 @@
+{
+  "name": "next-webpack-dev-compilation-leak",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "repro": "node scripts/measure.mjs",
+    "repro:fixed": "CACHE_UNAFFECTED=off node scripts/measure.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "playwright": "1.63.0",
+    "typescript": "7.1.2"
+  }
+}
